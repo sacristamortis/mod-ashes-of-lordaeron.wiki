@@ -35,17 +35,5 @@ itself to, knowing that nothing above it will enforce them.
 | Quest Implementation | In Progress | ![70%](https://progress-bar.xyz/70?width=200) |
 | Phasing & Ruins of Lordaeron | Early Stage | ![20%](https://progress-bar.xyz/20?width=200) |
 
-### Details
-
-- **Quest Writing — 100%**
-  All quest text, dialogue and story beats are finished.
-
-- **Quest Implementation — 70%**
-  Most quests are in the database (`quest_template`, creature/gameobject links, scripts). The rest are still being wired up and tested.
-
-- **Phasing & Ruins of Lordaeron — 20%**
-  Phase setup and work on the Ruins of Lordaeron area have started.
-
----
 
 *Last updated: December 2026*
