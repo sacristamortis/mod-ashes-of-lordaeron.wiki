@@ -1,3 +1,8 @@
+<html><head></head><body><h1>Campaign Overview</h1>
+<blockquote>
+<p><strong>Spoiler warning:</strong> This page outlines the Paladin class' story arcs and how they end.</p>
+</blockquote>
+
 The five were paladins, or close to it, and they believed what every paladin of Lordaeron
 was taught: that the Light answers the righteous. They died, rose, and found that it still
 answers them. That is the whole engine of the campaign. Each act asks a sharper version
